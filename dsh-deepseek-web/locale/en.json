@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web DeepSeek chat",
+    "description": "Adds a “Web DeepSeek” switch at the bottom of the left sidebar. While on, the agent can use the deepseek_web_chat tool to send messages inside chat.deepseek.com and bring the reply back; web replies and my final replies show up in a small floating dialog in the lower-right corner, and my final replies are also sent to the web page automatically. Turning it off removes the tool and closes the browser window. Sign in once in the browser window on first use."
+  }
+}

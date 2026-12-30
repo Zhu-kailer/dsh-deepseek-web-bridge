@@ -1,0 +1,17 @@
+# 网页版 DeepSeek 对话：一个 Host 插件 + 一个左侧栏开关
+- insert:
+    - id: dsh-deepseek-web
+      name: '@local/dsh-deepseek-web'
+      config:
+        # 等网页版回复的总时限（毫秒）
+        timeoutMs: 180000
+        # 页面打开后等输入框/登录状态的时限（毫秒）
+        loginGraceMs: 20000
+        # 固定调试端口；端口被占时会自动换一个
+        debugPort: 9333
+        # true = 无头模式（第一次登录前不要开）
+        headless: false
+        # 自定义浏览器路径；null = 自动找 Edge / Chrome
+        browserPath: null
+        # 我的最终回复自动发到网页版（对话浮窗里能看到两个方向）
+        mirrorAgentReplies: true
